@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Final Project Products 🛒</title>
+  <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Final Project Products 🛒</h1>
+
+    <button id="getBtn" class="main-btn">عرض المنتجات</button>
+
+    <p id="totalCount" style="font-weight: bold; margin-bottom: 10px;"></p>
+
+    <div class="products" id="products"></div>
+    <ul class="pagination" id="pagination"></ul>
+
+    <hr />
+
+    <div class="form-section">
+      <h2>إضافة منتج (POST)</h2>
+      <input id="postTitle" placeholder="العنوان" required />
+      <input id="postPrice" type="number" placeholder="السعر" min="0" required />
+      <textarea id="postDescription" placeholder="الوصف" rows="3"></textarea>
+      <button id="postBtn">إضافة</button>
+    </div>
+
+    <div class="form-section">
+      <h2>تعديل منتج كامل (PUT)</h2>
+      <input id="putId" type="number" placeholder="رقم المنتج (ID)" min="1" required />
+      <input id="putTitle" placeholder="العنوان" required />
+      <input id="putPrice" type="number" placeholder="السعر" min="0" required />
+      <textarea id="putDescription" placeholder="الوصف" rows="3"></textarea>
+      <button id="putBtn">تعديل</button>
+    </div>
+
+    <div class="form-section">
+      <h2>تعديل السعر فقط (PATCH)</h2>
+      <input id="patchId" type="number" placeholder="رقم المنتج (ID)" min="1" required />
+      <input id="patchPrice" type="number" placeholder="السعر الجديد" min="0" required />
+      <button id="patchBtn">تعديل السعر</button>
+    </div>
+
+    <div class="form-section">
+      <h2>حذف منتج (DELETE)</h2>
+      <input id="deleteId" type="number" placeholder="رقم المنتج (ID)" min="1" required />
+      <button id="deleteBtn" class="delete-btn">حذف</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
